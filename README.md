@@ -20,12 +20,16 @@ I enjoy experimenting with technology, building applications, and exploring how 
 
 **CURRENTLY INTERESTED IN**
 
-&#96;AI-powered products&#96; &nbsp; &#96;Full-stack development&#96; &nbsp; &#96;Network automation&#96;
+<p>
+  <img src="https://img.shields.io/badge/AI--powered%20products-263746?style=flat-square" alt="AI-powered products" />
+  <img src="https://img.shields.io/badge/Full--stack%20development-34495E?style=flat-square" alt="Full-stack development" />
+  <img src="https://img.shields.io/badge/Network%20automation-3B5B50?style=flat-square" alt="Network automation" />
+</p>
 
 ### Tools & technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,react,nodejs,flask,fastapi,mongodb,mysql,postgres,docker,linux,git&perline=7" alt="Technologies and tools" />
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,react,nodejs,flask,fastapi,mongodb,mysql,postgres,docker,linux,git&perline=7" alt="Python, Java, C++, JavaScript, React, Node.js, Flask, FastAPI, MongoDB, MySQL, PostgreSQL, Docker, Linux and Git" />
 </p>
 
 ---
